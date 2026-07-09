@@ -2,7 +2,7 @@
 
 A premium, dark-theme landing page for a fictional AI infrastructure platform. Glassmorphism, animated gradient orbs, scroll-triggered reveals, and micro-interactions throughout — built to Awwwards-level polish.
 
-**Deployment:** [View on Vercel](https://vercel.com/shourya-singhs-projects-4a2dcdb3/nexus-ai/89GrJRQuY27ePKrQBVn1HeKKbGLC)
+**Live demo:** [nexus-ai-two-cyan.vercel.app](https://nexus-ai-two-cyan.vercel.app/)
 
 ## Highlights
 
