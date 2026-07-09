@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NexusAI — AI SaaS Landing Page
+
+A premium, dark-theme landing page for a fictional AI infrastructure platform. Glassmorphism, animated gradient orbs, scroll-triggered reveals, and micro-interactions throughout — built to Awwwards-level polish.
+
+**Deployment:** [View on Vercel](https://vercel.com/shourya-singhs-projects-4a2dcdb3/nexus-ai/89GrJRQuY27ePKrQBVn1HeKKbGLC)
+
+## Highlights
+
+- **Hero** with parallax gradient orbs and a mock AI dashboard — SVG line chart that draws itself, live-animating bars, and counting stat tiles
+- **Interactive demo** — type a prompt and watch a simulated AI response stream in word by word
+- **Bento features grid** with mouse-follow spotlight glow and animated SVG illustrations
+- **Infinite logo marquee**, animated stat counters, terminal-style code walkthrough, pricing with a spring-physics billing toggle, masonry testimonials, accessible FAQ accordion, and a particle CTA
+- **Custom cursor** (dot + spring-lagged ring) that reacts to interactive elements, auto-disabled on touch devices
+- Fluid `clamp()` typography, film-grain noise overlay, `prefers-reduced-motion` support, WCAG-conscious focus states, and code-split below-fold sections
+
+## Tech Stack
+
+| | |
+|---|---|
+| Framework | [Next.js 16](https://nextjs.org) (App Router, Turbopack) |
+| Language | TypeScript |
+| Styling | [Tailwind CSS v4](https://tailwindcss.com) (CSS-first config) |
+| Animation | [Framer Motion](https://www.framer.com/motion/) |
+| Icons | [Lucide](https://lucide.dev) |
+| Font | Geist / Geist Mono via `next/font` |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+For a production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+  layout.tsx        # Root layout, fonts, metadata, custom cursor
+  page.tsx          # Section assembly (below-fold sections code-split)
+  globals.css       # Design tokens, glass/glow utilities, animations
+components/
+  Navbar.tsx        # Scroll-aware glass navbar + mobile menu
+  Hero.tsx          # Hero with animated dashboard preview
+  LogoMarquee.tsx   # Infinite scrolling brand ticker
+  Features.tsx      # Bento grid with spotlight hover
+  Stats.tsx         # Scroll-triggered animated counters
+  HowItWorks.tsx    # 4-step walkthrough with terminal blocks
+  InteractiveDemo.tsx # Fake AI prompt/response widget
+  Pricing.tsx       # 3-tier pricing with billing toggle
+  Testimonials.tsx  # Masonry testimonial grid
+  FAQ.tsx           # Animated accordion
+  CTA.tsx           # Gradient card with floating particles
+  Footer.tsx        # Links, newsletter, social icons
+  CursorGlow.tsx    # Custom cursor effect
+  BrandLogos.tsx    # Inline-SVG brand wordmarks
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All visuals are CSS/SVG — no images, no external assets.
